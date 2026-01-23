@@ -1,1 +1,26 @@
 @import "tailwindcss";
+
+.input-label{
+    @apply text-sm font-semibold text-black/70;
+}
+
+.input{
+    @apply bg-blue-100 py-2 px-4 shadow-xs focus:outline-gray-400 my-1 rounded border border-gray-300
+}
+
+.btn{
+    @apply cursor-pointer text-white px-4 py-2 rounded transition-all
+}
+
+.btn{
+    @apply font-medium cursor-pointer text-white rounded active:scale-95 transition-all duration-300
+}
+
+.action{
+    @apply font-medium cursor-pointer text-white hover:underline rounded
+}
+
+.row{
+    @apply *:px-6 *:py-4 *:first:font-medium whitespace-nowrap *:last:space-x-4 *:last:*:first:text-green-600 *:last:*:first:px-0! *:last:*:last:text-red-600
+}
+
